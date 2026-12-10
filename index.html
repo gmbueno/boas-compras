@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Relatos de quem comprou e usou. Explore gadgets, ferramentas e itens para casa que fizeram diferença no dia a dia.">
+  <meta name="theme-color" content="#f6f4eb">
+  <title>Boas Compras — Compras que valeram a pena</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/barlow-condensed.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalogo">Pular para as compras</a>
+  <header class="site-header" id="inicio">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#inicio"><span class="mark" aria-hidden="true">↗</span> Boas Compras</a>
+      <nav aria-label="Navegação principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#sobre">Sobre a seleção</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Compras que<br> valeram <em>a pena.</em></h1>
+        <p>De um fone que deixa a viagem mais tranquila a uma impressora que fabrica peças em casa. O que fez diferença para quem comprou e usou.</p>
+        <a class="primary-link" href="#catalogo">Explorar compras <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="hero-feature">
+        <img src="./assets/steam-deck.webp" width="1120" height="630" fetchpriority="high" alt="Steam Deck OLED preto com o jogo Cocoon na tela">
+        <figcaption>
+          <div>
+            <span class="eyebrow">Em destaque · Games</span>
+            <a href="#steam-deck">Steam Deck OLED <span aria-hidden="true">↘</span></a>
+          </div>
+          <p>O PC gamer para jogar de pouquinho em pouquinho.</p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="catalog" id="catalogo" aria-labelledby="catalog-title">
+      <header class="catalog-header">
+        <div>
+          <h2 id="catalog-title">Explore o catálogo</h2>
+          <p>Veja o que fez cada compra valer a pena na prática.</p>
+        </div>
+        <div class="search" id="search-controls" role="search" hidden>
+          <label for="search">Buscar no catálogo</label>
+          <div class="search-field">
+            <span aria-hidden="true" class="search-icon"></span>
+            <input id="search" type="search" placeholder="Ex.: fone, Kindle, café" autocomplete="off">
+          </div>
+        </div>
+      </header>
+
+      <div class="filter-bar" id="filter-controls" hidden>
+        <div class="filters" role="group" aria-label="Filtrar por categoria">
+          <button type="button" data-filter="todas" aria-pressed="true">Todas</button>
+          <button type="button" data-filter="tech" aria-pressed="false">Tech &amp; gadgets</button>
+          <button type="button" data-filter="casa" aria-pressed="false">Casa &amp; cozinha</button>
+          <button type="button" data-filter="mesa" aria-pressed="false">Mesa &amp; oficina</button>
+          <button type="button" data-filter="hobbies" aria-pressed="false">Hobbies &amp; games</button>
+        </div>
+        <p class="result-count" id="result-count" role="status"></p>
+      </div>
+
+      <div class="grid" id="products">
+        <article class="card" id="airpods" data-category="tech" tabindex="-1" aria-labelledby="airpods-title">
+          <div class="photo"><img src="./assets/airpods.webp" width="500" height="379" loading="lazy" alt="AirPods Pro 3 brancos com o estojo de carregamento"></div>
+          <div class="card-content">
+            <span class="category">Tech &amp; gadgets</span>
+            <h3 id="airpods-title">AirPods Pro</h3>
+            <p class="benefit">Menos barulho na viagem</p>
+            <p class="report">Depois de cerca de três anos com os Pro 2, um dono elegeu os fones como sua melhor compra pela frequência de uso. Em outro relato, alguém que mora num bairro barulhento diz que o cancelamento de ruído dos Pro 3 fez deles seus fones mais usados.</p>
+            <p class="tip"><strong>Antes de comprar</strong> Vale testar o encaixe. A foto e a página da Apple mostram os Pro 3.</p>
+            <div class="card-links">
+              <a class="product-link" href="https://www.apple.com/br/airpods-pro/">Ver produto <span aria-hidden="true">↗</span><span class="sr-only"> — AirPods Pro</span></a>
+              <div class="sources">
+                <a href="https://www.reddit.com/r/airpods/comments/1l3j0g8/">r/airpods <span aria-hidden="true">↗</span><span class="sr-only"> — AirPods Pro</span></a>
+                <a href="https://www.reddit.com/r/airpods/comments/1s6uvbc/">Relato dos Pro 3 <span aria-hidden="true">↗</span><span class="sr-only"> — AirPods Pro</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="kindle" data-category="tech" tabindex="-1" aria-labelledby="kindle-title">
+          <div class="photo"><img src="./assets/kindle.webp" width="760" height="539" loading="lazy" alt="Kindle Paperwhite com capa aberta e a árvore da tela de início"></div>
+          <div class="card-content">
+            <span class="category">Tech &amp; gadgets</span>
+            <h3 id="kindle-title">Kindle Paperwhite</h3>
+            <p class="benefit">Ler à noite sem acender o abajur</p>
+            <p class="report">Uma pessoa comprou um Paperwhite usado por impulso e o elegeu a melhor compra do ano. Outra contou que passou de cerca de um livro por ano para vários por semana. Quem lê à noite destacou a tela iluminada.</p>
+            <p class="tip"><strong>Antes de comprar</strong> Para PDFs grandes ou revistas coloridas, vale testar antes. O ponto forte é a leitura de livros em texto corrido.</p>
+            <div class="card-links">
+              <a class="product-link" href="https://www.amazon.com.br/kindle-paperwhite/dp/B0CFPL6CFY">Ver produto <span aria-hidden="true">↗</span><span class="sr-only"> — Kindle Paperwhite</span></a>
+              <div class="sources">
+                <a href="https://www.reddit.com/r/kindle/comments/1v9xbee/">r/kindle <span aria-hidden="true">↗</span><span class="sr-only"> — Kindle Paperwhite</span></a>
+                <a href="https://www.reddit.com/r/conversas/comments/158ngq7/">Relatos em português <span aria-hidden="true">↗</span><span class="sr-only"> — Kindle Paperwhite</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="airtag" data-category="tech" tabindex="-1" aria-labelledby="airtag-title">
+          <div class="photo"><img src="./assets/airtag.webp" width="760" height="428" loading="lazy" alt="AirTag em um chaveiro de couro ao lado de chaves"></div>
+          <div class="card-content">
+            <span class="category">Tech &amp; gadgets</span>
+            <h3 id="airtag-title">Apple AirTag</h3>
+            <p class="benefit">Achar a bolsa antes de desistir dela</p>
+            <p class="report">Num relato de viagem pelo Japão, o AirTag ajudou a localizar uma bolsa esquecida. Em outro, o rastreador mostrou que uma mala do casal tinha ficado na Cidade do México.</p>
+            <p class="tip"><strong>Antes de comprar</strong> Para configurar, você precisa de um aparelho Apple compatível. Longe de você, a atualização depende da rede Buscar.</p>
+            <div class="card-links">
+              <a class="product-link" href="https://www.apple.com/br/airtag/">Ver produto <span aria-hidden="true">↗</span><span class="sr-only"> — Apple AirTag</span></a>
+              <div class="sources">
+                <a href="https://www.reddit.com/r/JapanTravelTips/comments/1x2ryeq/">r/JapanTravelTips <span aria-hidden="true">↗</span><span class="sr-only"> — Apple AirTag</span></a>
+                <a href="https://www.reddit.com/r/AirTags/comments/1ui4llu/">Relato da mala <span aria-hidden="true">↗</span><span class="sr-only"> — Apple AirTag</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="steam-deck" data-category="hobbies" tabindex="-1" aria-labelledby="steam-deck-title">
+          <div class="card-content">
+            <span class="category">Hobbies &amp; games</span>
+            <h3 id="steam-deck-title">Steam Deck OLED</h3>
+            <p class="benefit">Jogar mesmo quando só sobram 20 minutos</p>
+            <p class="report">Um comprador trocou o hábito de carregar o notebook gamer por um Deck OLED de 1 TB. Em outra conversa, pais de crianças pequenas destacam como suspender e retomar o jogo ajuda a aproveitar intervalos curtos.</p>
+            <p class="tip"><strong>Antes de comprar</strong> Confira a compatibilidade dos seus jogos no Steam. Se for importar, compare o custo total e a garantia.</p>
+            <div class="card-links">
+              <a class="product-link" href="https://www.steamdeck.com/en/oled">Ver produto <span aria-hidden="true">↗</span><span class="sr-only"> — Steam Deck OLED</span></a>
+              <div class="sources">
+                <a href="https://www.reddit.com/r/SteamDeck/comments/1cfgndk/">r/SteamDeck <span aria-hidden="true">↗</span><span class="sr-only"> — Steam Deck OLED</span></a>
+                <a href="https://www.reddit.com/r/SteamDeck/comments/1ds44l8/">Relatos de pais <span aria-hidden="true">↗</span><span class="sr-only"> — Steam Deck OLED</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="xiaomi-s20" data-category="casa" tabindex="-1" aria-labelledby="xiaomi-s20-title">
+          <div class="card-content">
+            <span class="category">Casa &amp; cozinha</span>
+            <h3 id="xiaomi-s20-title">Xiaomi Robot Vacuum S20</h3>
+            <p class="benefit">Tirar pelos e poeira do chão com mais frequência</p>
+            <p class="report">Quem comprou o S20 para um apartamento com dois gatos colocou o robô para rodar todo dia e passou a esvaziar o coletor em dias alternados. Outro morador, num tópico brasileiro, passou a usar um robô diariamente para lidar com os pelos e a areia dos gatos.</p>
+            <p class="tip"><strong>Antes de comprar</strong> Veja se ele passa pelos desníveis e sob os móveis. Confira a reposição de filtros e escovas.</p>
+            <div class="card-links">
+              <a class="product-link" href="https://www.mi.com/br/product/xiaomi-robot-vacuum-s20/">Ver produto <span aria-hidden="true">↗</span><span class="sr-only"> — Xiaomi Robot Vacuum S20</span></a>
+              <div class="sources">
+                <a href="https://www.reddit.com/r/VidaAdulta/comments/1m0iwp8/comment/n3d1iuk/">r/VidaAdulta <span aria-hidden="true">↗</span><span class="sr-only"> — Xiaomi Robot Vacuum S20</span></a>
+                <a href="https://www.reddit.com/r/VidaRealBrasil/comments/1lrwkjp/">Relato com gatos <span aria-hidden="true">↗</span><span class="sr-only"> — Xiaomi Robot Vacuum S20</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="bambu-a1-mini" data-category="hobbies" tabindex="-1" aria-labelledby="bambu-a1-mini-title">
+          <div class="card-content">
+            <span class="category">Hobbies &amp; games</span>
+            <h3 id="bambu-a1-mini-title">Bambu Lab A1 mini</h3>
+            <p class="benefit">Imprimir suas próprias peças e protótipos</p>
+            <p class="report">Um dono diz que foi a compra que mais o animou em anos. Outro comprou uma segunda unidade para rodar protótipos em paralelo, e há quem destaque o tamanho compacto para um apartamento.</p>
+            <p class="tip"><strong>Antes de comprar</strong> A área de impressão é de 18 × 18 × 18 cm. Meça as peças que pretende fazer e reserve espaço para o filamento.</p>
+            <div class="card-links">
+              <a class="product-link" href="https://us.store.bambulab.com/products/a1-mini">Ver produto <span aria-hidden="true">↗</span><span class="sr-only"> — Bambu Lab A1 mini</span></a>
+              <div class="sources">
+                <a href="https://www.reddit.com/r/BambuLab/comments/1nacnnv/comment/ncvpgg8/">r/BambuLab <span aria-hidden="true">↗</span><span class="sr-only"> — Bambu Lab A1 mini</span></a>
+                <a href="https://www.reddit.com/r/BambuLabA1mini/comments/1jf2a9q/">Mais relatos <span aria-hidden="true">↗</span><span class="sr-only"> — Bambu Lab A1 mini</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="mx-master" data-category="mesa" tabindex="-1" aria-labelledby="mx-master-title">
+          <div class="card-content">
+            <span class="category">Mesa &amp; oficina</span>
+            <h3 id="mx-master-title">Logitech MX Master 3S</h3>
+            <p class="benefit">Rolar planilhas para o lado com o polegar</p>
+            <p class="report">Um usuário chama o 3S de seu melhor mouse e elogia a rolagem depois de um mês de uso intenso com PDFs e páginas longas. A roda lateral é prática em planilhas largas e linhas do tempo.</p>
+            <p class="tip"><strong>Antes de comprar</strong> Experimente a pegada se tiver mãos pequenas. Há relatos de comportamento irregular na rolagem.</p>
+            <div class="card-links">
+              <a class="product-link" href="https://www.logitech.com/pt-br/shop/p/mx-master-3s">Ver produto <span aria-hidden="true">↗</span><span class="sr-only"> — Logitech MX Master 3S</span></a>
+              <div class="sources">
+                <a href="https://www.reddit.com/r/logitech/comments/1am3ax4/">r/logitech <span aria-hidden="true">↗</span><span class="sr-only"> — Logitech MX Master 3S</span></a>
+                <a href="https://www.reddit.com/r/Reviews/comments/1y7l859/">Relato após dois anos <span aria-hidden="true">↗</span><span class="sr-only"> — Logitech MX Master 3S</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="air-fryer" data-category="casa" tabindex="-1" aria-labelledby="air-fryer-title">
+          <div class="card-content">
+            <span class="category">Casa &amp; cozinha</span>
+            <h3 id="air-fryer-title">Air fryer de cesto</h3>
+            <p class="benefit">Dar crocância às sobras sem ligar o forno</p>
+            <p class="report">Num tópico brasileiro sobre dinheiro bem gasto, donos dizem que a air fryer simplificou a cozinha a ponto de comprarem uma melhor se soubessem o quanto iam usar. Outra pessoa a usa para retomar a textura de pizza e pão.</p>
+            <p class="tip"><strong>Antes de comprar</strong> Prefira comparar a área útil do cesto. A Philips Walita Série 3000 de 4,1 L é um exemplo da categoria.</p>
+            <div class="card-links">
+              <a class="product-link" href="https://www.philips.com.br/c-p/RI9252_41/3000-series-airfryer">Ver produto <span aria-hidden="true">↗</span><span class="sr-only"> — Air fryer de cesto</span></a>
+              <div class="sources">
+                <a href="https://www.reddit.com/r/conversas/comments/158ngq7/">r/conversas <span aria-hidden="true">↗</span><span class="sr-only"> — Air fryer de cesto</span></a>
+                <a href="https://www.reddit.com/r/brasil/comments/1us7wfo/">Mais relatos <span aria-hidden="true">↗</span><span class="sr-only"> — Air fryer de cesto</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="lava-loucas" data-category="casa" tabindex="-1" aria-labelledby="lava-loucas-title">
+          <div class="card-content">
+            <span class="category">Casa &amp; cozinha</span>
+            <h3 id="lava-loucas-title">Lava-louças compacta</h3>
+            <p class="benefit">Recuperar o tempo que ia embora na pia</p>
+            <p class="report">Uma pessoa contou que, com a lava-louças e o robô aspirador, passou a usar o tempo poupado com a família. Outra recomenda a Electrolux que já teve e pretende comprar de novo.</p>
+            <p class="tip"><strong>Antes de comprar</strong> Meça a bancada e as suas maiores panelas. O link mostra uma Electrolux de 8 serviços como referência.</p>
+            <div class="card-links">
+              <a class="product-link" href="https://loja.electrolux.com.br/lava-loucas-8-servicos-branco-electrolux-ll08b/p">Ver produto <span aria-hidden="true">↗</span><span class="sr-only"> — Lava-louças compacta</span></a>
+              <div class="sources">
+                <a href="https://www.reddit.com/r/brasil/comments/1r37mmp/comment/o52ckhw/">r/brasil <span aria-hidden="true">↗</span><span class="sr-only"> — Lava-louças compacta</span></a>
+                <a href="https://www.reddit.com/r/VidaRealBrasil/comments/1lkznrq/">Relatos de instalação e uso <span aria-hidden="true">↗</span><span class="sr-only"> — Lava-louças compacta</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="tapo-p110" data-category="casa" tabindex="-1" aria-labelledby="tapo-p110-title">
+          <div class="card-content">
+            <span class="category">Casa &amp; cozinha</span>
+            <h3 id="tapo-p110-title">TP-Link Tapo P110</h3>
+            <p class="benefit">Descobrir quanto cada aparelho consome</p>
+            <p class="report">Um usuário do Home Assistant elogia a medição de energia e diz que funcionou melhor para ele do que as tomadas que estava substituindo. Dá para acompanhar cargas compatíveis pelo aplicativo Tapo.</p>
+            <p class="tip"><strong>Antes de comprar</strong> A versão brasileira é de 10 A. Confira a potência e o tipo de carga aceitos antes de conectar um aparelho.</p>
+            <div class="card-links">
+              <a class="product-link" href="https://www.tp-link.com/br/home-networking/smart-plug/tapo-p110/">Ver produto <span aria-hidden="true">↗</span><span class="sr-only"> — TP-Link Tapo P110</span></a>
+              <div class="sources">
+                <a href="https://www.reddit.com/r/homeassistant/comments/1l3in4o/comment/mw3dq6q/">r/homeassistant <span aria-hidden="true">↗</span><span class="sr-only"> — TP-Link Tapo P110</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="ifixit" data-category="mesa" tabindex="-1" aria-labelledby="ifixit-title">
+          <div class="card-content">
+            <span class="category">Mesa &amp; oficina</span>
+            <h3 id="ifixit-title">iFixit Pro Tech Toolkit</h3>
+            <p class="benefit">Ter a ponta certa para abrir um eletrônico</p>
+            <p class="report">Um usuário do fórum iFixit leva o kit para o trabalho e afirma usá-lo quase todo dia. Um editor da PCWorld também destaca o conjunto entre os kits que já usou.</p>
+            <p class="tip"><strong>Antes de comprar</strong> Para um único conserto, veja antes quais pontas e ferramentas o seu aparelho pede.</p>
+            <div class="card-links">
+              <a class="product-link" href="https://www.ifixit.com/products/pro-tech-toolkit">Ver produto <span aria-hidden="true">↗</span><span class="sr-only"> — iFixit Pro Tech Toolkit</span></a>
+              <div class="sources">
+                <a href="https://www.ifixit.com/Answers/View/945687/Is+the+screw+driver+set+a+good+choice">Fórum iFixit <span aria-hidden="true">↗</span><span class="sr-only"> — iFixit Pro Tech Toolkit</span></a>
+                <a href="https://www.pcworld.com/article/2331509/my-favorite-electronics-tool-kit-from-ifixit-is-20-off.html">PCWorld <span aria-hidden="true">↗</span><span class="sr-only"> — iFixit Pro Tech Toolkit</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="aeropress" data-category="casa" tabindex="-1" aria-labelledby="aeropress-title">
+          <div class="photo photo-small"><img src="./assets/aeropress.webp" width="413" height="620" loading="lazy" alt="Café sendo preparado sob pressão com uma AeroPress"></div>
+          <div class="card-content">
+            <span class="category">Casa &amp; cozinha</span>
+            <h3 id="aeropress-title">AeroPress Original</h3>
+            <p class="benefit">Fazer café bom em porções individuais</p>
+            <p class="report">Num tópico sobre a melhor compra que já fizeram, um dono contou que preparava café na AeroPress todos os dias havia cinco ou seis anos. Outro comentou que usava a sua diariamente, às vezes mais de uma vez.</p>
+            <p class="tip"><strong>Antes de comprar</strong> A Original faz porções pequenas. Inclua os filtros na conta se for usar papel.</p>
+            <div class="card-links">
+              <a class="product-link" href="https://aeropress.com/products/aeropress-coffee-maker">Ver produto <span aria-hidden="true">↗</span><span class="sr-only"> — AeroPress Original</span></a>
+              <div class="sources">
+                <a href="https://www.reddit.com/r/UKFrugal/comments/179xlyl/comment/k598fyo/">r/UKFrugal <span aria-hidden="true">↗</span><span class="sr-only"> — AeroPress Original</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="brother-ptouch" data-category="mesa" tabindex="-1" aria-labelledby="brother-ptouch-title">
+          <div class="card-content">
+            <span class="category">Mesa &amp; oficina</span>
+            <h3 id="brother-ptouch-title">Brother P-touch PT-D220</h3>
+            <p class="benefit">Identificar cabos e caixas de primeira</p>
+            <p class="report">Um usuário do BuyItForLife comprou a PT-D220 para organização e diz gostar dela. Em outro relato, um casal escolheu a mesma etiquetadora para a despensa e a garagem porque ela dispensa o celular.</p>
+            <p class="tip"><strong>Antes de comprar</strong> Confira a disponibilidade e o preço das fitas TZe na largura que você pretende usar.</p>
+            <div class="card-links">
+              <a class="product-link" href="https://www.brother-usa.com/product-support/PTD220">Ver produto <span aria-hidden="true">↗</span><span class="sr-only"> — Brother P-touch PT-D220</span></a>
+              <div class="sources">
+                <a href="https://www.reddit.com/r/BuyItForLife/comments/1rglhgp/">r/BuyItForLife <span aria-hidden="true">↗</span><span class="sr-only"> — Brother P-touch PT-D220</span></a>
+                <a href="https://www.reddit.com/r/ProductProbe/comments/1y0d98n/">Relato de uso em casa <span aria-hidden="true">↗</span><span class="sr-only"> — Brother P-touch PT-D220</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="card" id="loop-experience" data-category="hobbies" tabindex="-1" aria-labelledby="loop-experience-title">
+          <div class="card-content">
+            <span class="category">Hobbies &amp; games</span>
+            <h3 id="loop-experience-title">Loop Experience 2</h3>
+            <p class="benefit">Baixar o volume do show e ainda curtir a música</p>
+            <p class="report">Um grupo levou esses protetores a um show alto e recomendou a compra. Quem participou da discussão descreveu o efeito como baixar o volume, mantendo a música audível.</p>
+            <p class="tip"><strong>Antes de comprar</strong> Teste o encaixe das ponteiras. A percepção do som e o conforto variam entre pessoas.</p>
+            <div class="card-links">
+              <a class="product-link" href="https://www.loopearplugs.com/products/experience">Ver produto <span aria-hidden="true">↗</span><span class="sr-only"> — Loop Experience 2</span></a>
+              <div class="sources">
+                <a href="https://www.reddit.com/r/phoebebridgers/comments/1xcut7s/">r/phoebebridgers <span aria-hidden="true">↗</span><span class="sr-only"> — Loop Experience 2</span></a>
+                <a href="https://www.reddit.com/r/LoopEarplugs/comments/1myca8o/">Uma experiência diferente <span aria-hidden="true">↗</span><span class="sr-only"> — Loop Experience 2</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="empty" hidden>
+        <h3>Nenhuma compra encontrada</h3>
+        <p>Tente buscar pelo tipo de produto ou mudar a categoria.</p>
+        <button id="reset" type="button">Limpar busca e filtro</button>
+      </div>
+    </section>
+
+    <section class="about" id="sobre" aria-labelledby="about-title">
+      <h2 id="about-title">Sobre a seleção</h2>
+      <div>
+        <p>A seleção reúne relatos públicos de quem comprou ou usou os produtos, principalmente em comunidades brasileiras e internacionais do Reddit. Entraram compras que resolveram um problema, abriram espaço para um hobby ou continuaram úteis depois da empolgação inicial.</p>
+        <p>Os relatos são experiências individuais. Os links de produto levam ao fabricante ou à loja oficial, sem afiliação. Quando o relato fala da categoria, o modelo no link é um exemplo.</p>
+        <details>
+          <summary>Créditos das imagens</summary>
+          <ul>
+            <li>Steam Deck OLED — <a href="https://www.steamdeck.com/en/press">kit de imprensa da Valve</a>.</li>
+            <li>AirPods Pro — <a href="https://commons.wikimedia.org/wiki/File:AirPods_Pro_3_with_case.jpg">Auggie G</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</li>
+            <li>Kindle Paperwhite — <a href="https://commons.wikimedia.org/wiki/File:2023_Amazon_Kindle_Paperwhite_(2).jpg">Jacek Halicki</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+            <li>AirTag — <a href="https://commons.wikimedia.org/wiki/File:Apple_AirTag_(51334123725).jpg">ajay_suresh</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</li>
+            <li>AeroPress — <a href="https://craftcoffeespot.com/">Craft Coffee Spot</a>, <a href="https://commons.wikimedia.org/wiki/File:Brewing_Coffee_with_AeroPress.jpg">imagem original</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</li>
+          </ul>
+          <p>As imagens foram redimensionadas e convertidas para WebP. Algumas aparecem recortadas na página.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="wordmark" href="#inicio"><span class="mark" aria-hidden="true">↗</span> Boas Compras</a>
+      <a href="https://github.com/gmbueno/boas-compras">Ver no GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>
